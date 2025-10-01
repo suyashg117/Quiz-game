@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "poppins", sans-serif;
+  box-sizing: border-box;
+}
+body {
+  background: linear-gradient(135deg, #153677, #4e085f);
+}
+.container {
+  width: 90%;
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  max-width: 600px;
+  margin: 100px auto 20px;
+}
+.container h1 {
+  font-size: 25px;
+  font-weight: 600;
+  color: #001e4d;
+  border-bottom: 1px solid #333;
+  padding-bottom: 30px;
+}
+.quize {
+  padding: 20px 0;
+}
+.quize h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #001e4d;
+}
+.btn {
+  background: #fff; /* Blue color */
+  color: #222;
+  width: 100%;
+  border: 1px solid #222;
+  padding: 10px;
+  margin: 10px 0;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: left;
+}
+.btn:hover:not([disabled]) {
+  background: #222; /* Darker blue on hover */
+  color: #fff;
+}
+.btn :disabled {
+  cursor: no-drop;
+}
+
+#next-button {
+  padding: 10px;
+  width: 150px;
+  background: #001e4d;
+  color: #fff;
+  border-radius: 4px;
+  margin: 20px 0;
+
+  border: 0;
+  font-weight: 500;
+  cursor: pointer;
+  display: none;
+}
+.correct {
+  background: #9aeabc;
+}
+.incorrect {
+  background: #ff9393;
+}
